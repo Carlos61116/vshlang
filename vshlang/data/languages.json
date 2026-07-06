@@ -1,0 +1,169 @@
+{
+  "languages": [
+    {
+      "id": "troll",
+      "phonology": {
+        "consonants": [
+          { "phoneme": "g", "weight": 5 },
+          { "phoneme": "r", "weight": 4 },
+          { "phoneme": "k", "weight": 3 },
+          { "phoneme": "z", "weight": 2 },
+          { "phoneme": "th", "weight": 2 },
+          { "phoneme": "m", "weight": 1 }
+        ],
+        "vowels": [
+          { "phoneme": "a", "weight": 5 },
+          { "phoneme": "u", "weight": 3 },
+          { "phoneme": "o", "weight": 2 }
+        ],
+        "syllable_patterns": ["CVC", "CV", "CVCC"]
+      },
+      "syllables_per_word": { "min": 1, "max": 3 },
+      "synonyms": { "max_synonyms": 3, "chances": [0.5, 0.2] },
+	  "grammar": {
+		"word_order_options": [
+		  { "order": "SVO", "weight": 5 },
+		  { "order": "SOV", "weight": 3 },
+		  { "order": "VSO", "weight": 1 }
+		],
+		"question_strategy_options": [
+		  { "strategy": "same_order", "weight": 3 },
+		  { "strategy": "independent_order", "weight": 1 },
+		  { "strategy": "particle_marker", "weight": 2 }
+		],
+		"affix_syllables": { "min": 1, "max": 1 },
+		"verb_slots": [
+		  {
+			"feature": "tense",
+			"required": true,
+			"values": ["present", "past", "future"],
+			"position_options": [
+			  { "position": "prefix", "weight": 1 },
+			  { "position": "suffix", "weight": 3 }
+			]
+		  },
+		  {
+			"feature": "negation",
+			"required": false,
+			"inclusion_chance": 0.5,
+			"values": ["negative"],
+			"position_options": [
+			  { "position": "prefix", "weight": 2 },
+			  { "position": "suffix", "weight": 2 }
+			]
+		  }
+		  ]
+	  }
+    },
+    {
+      "id": "orc",
+      "phonology": {
+        "consonants": [
+          { "phoneme": "g", "weight": 4 },
+          { "phoneme": "k", "weight": 4 },
+          { "phoneme": "z", "weight": 3 },
+          { "phoneme": "sh", "weight": 3 },
+          { "phoneme": "n", "weight": 2 },
+          { "phoneme": "d", "weight": 1 }
+        ],
+        "vowels": [
+          { "phoneme": "a", "weight": 4 },
+          { "phoneme": "o", "weight": 4 },
+          { "phoneme": "u", "weight": 2 }
+        ],
+        "syllable_patterns": ["CVC", "CCVC"]
+      },
+      "syllables_per_word": { "min": 2, "max": 4 },
+      "synonyms": { "max_synonyms": 4, "chances": [0.6, 0.3, 0.1] },
+	  "grammar": {
+		"word_order_options": [
+		  { "order": "SVO", "weight": 5 },
+		  { "order": "SOV", "weight": 3 },
+		  { "order": "VSO", "weight": 1 }
+		],
+		"question_strategy_options": [
+		  { "strategy": "same_order", "weight": 3 },
+		  { "strategy": "independent_order", "weight": 1 },
+		  { "strategy": "particle_marker", "weight": 2 }
+		],
+		"affix_syllables": { "min": 1, "max": 1 },
+		"verb_slots": [
+		  {
+			"feature": "tense",
+			"required": true,
+			"values": ["present", "past", "future"],
+			"position_options": [
+			  { "position": "prefix", "weight": 1 },
+			  { "position": "suffix", "weight": 3 }
+			]
+		  },
+		  {
+			"feature": "negation",
+			"required": false,
+			"inclusion_chance": 0.5,
+			"values": ["negative"],
+			"position_options": [
+			  { "position": "prefix", "weight": 2 },
+			  { "position": "suffix", "weight": 2 }
+			]
+		  }
+		]
+	  }
+	},	  
+    {
+      "id": "elvish",
+      "phonology": {
+        "consonants": [
+          { "phoneme": "l", "weight": 5 },
+          { "phoneme": "n", "weight": 4 },
+          { "phoneme": "s", "weight": 3 },
+          { "phoneme": "th", "weight": 3 },
+          { "phoneme": "v", "weight": 2 },
+          { "phoneme": "r", "weight": 2 }
+        ],
+        "vowels": [
+          { "phoneme": "e", "weight": 5 },
+          { "phoneme": "i", "weight": 4 },
+          { "phoneme": "a", "weight": 3 },
+          { "phoneme": "ae", "weight": 1 }
+        ],
+        "syllable_patterns": ["CV", "CVC", "VC"]
+      },
+      "syllables_per_word": { "min": 2, "max": 3 },
+      "synonyms": { "max_synonyms": 2, "chances": [0.4] },
+	  "grammar": {
+		"word_order_options": [
+		  { "order": "SVO", "weight": 5 },
+		  { "order": "SOV", "weight": 3 },
+		  { "order": "VSO", "weight": 1 }
+		],
+		"question_strategy_options": [
+		  { "strategy": "same_order", "weight": 3 },
+		  { "strategy": "independent_order", "weight": 1 },
+		  { "strategy": "particle_marker", "weight": 2 }
+		],
+		"affix_syllables": { "min": 1, "max": 1 },
+		"verb_slots": [
+		  {
+			"feature": "tense",
+			"required": true,
+			"values": ["present", "past", "future"],
+			"position_options": [
+			  { "position": "prefix", "weight": 1 },
+			  { "position": "suffix", "weight": 3 }
+			]
+		  },
+		  {
+			"feature": "negation",
+			"required": false,
+			"inclusion_chance": 0.5,
+			"values": ["negative"],
+			"position_options": [
+			  { "position": "prefix", "weight": 2 },
+			  { "position": "suffix", "weight": 2 }
+			]
+		  }
+	  }
+    }
+  ]
+}
